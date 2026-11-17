@@ -223,3 +223,14 @@ scripts/                baixar certificados, instalar atalhos
 tests/                  testes com PDFs fictícios
 docs/                   logo e imagens deste README
 ```
+
+## Licença
+
+Copyright (C) 2026 Vanessa GLdev
+
+Este programa é software livre, distribuído sob a **GNU Affero General Public
+License, versão 3 ou posterior** (AGPL-3.0-or-later). Veja o arquivo
+[LICENSE](LICENSE).
+
+A AGPL é obrigatória aqui porque o projeto usa o
+[PyMuPDF](https://pymupdf.readthedocs.io/), que é distribuído sob AGPL-3.0.
